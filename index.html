@@ -80,7 +80,7 @@
     .news li + li { margin-top: .46rem; }
     .news li > :first-child, .publication-meta { color: var(--muted); font: .89rem/1.55 var(--sans); }
     .news li > :first-child { padding-top: .15rem; font-variant-numeric: tabular-nums; }
-    #publications, #experience { margin-top: 2.3rem; }
+    #news, #publications, #experience { margin-top: 2.3rem; }
     .appointments > li { display: grid; grid-template-columns: 10.2rem minmax(0, 1fr); gap: 1rem; }
     .appointments > li + li { margin-top: 1rem; }
     .company-roles { margin-top: .45rem; padding-left: 1rem; border-left: 1px solid var(--line); }
@@ -230,6 +230,32 @@
         <article><h3>Train a better planner</h3><p>RoXDrive checks whether a simulated scene follows the car’s actions before using it for training. In the nuScenes evaluation, DiffusionDrive recorded 27.6% fewer safety violations.</p><a href="https://arxiv.org/abs/2609.36851">RoXDrive evaluation ↗</a></article>
         <article><h3>Respond in real time</h3><p>Matrix-Game 2.0 generated minutes of gameplay at 25 frames per second as players moved and turned. We released the code and model weights.</p><a href="https://matrix-game-v2.github.io/">Matrix-Game 2.0 release ↗</a></article>
       </div>
+    </section>
+
+    <section id="news" class="news" aria-labelledby="news-heading">
+      <h2 id="news-heading">News</h2>
+      <ul>
+        <li>
+          <time datetime="2026-11">Nov 2026</time>
+          <p>In <a href="https://arxiv.org/abs/2611.00596">X-World 1.6</a>, we introduced <strong>Virtual City</strong>, a feature that uses all available cloud data about a real-world location to build an interactive environment for closed-loop training and simulation with VLA 2.0.</p>
+        </li>
+        <li>
+          <time datetime="2026-03">Mar 2026</time>
+          <p>We introduced <a href="https://arxiv.org/abs/2603.19979">X-World 1.0</a>, a controllable world model that generates multi-camera driving footage for training end-to-end driving systems.</p>
+        </li>
+        <li>
+          <time datetime="2025-09">Sep 2025</time>
+          <p>I joined XPENG, where I founded and now lead the world model team.</p>
+        </li>
+        <li>
+          <time datetime="2025-08">Aug 2025</time>
+          <p>We released the <a href="https://matrix-game-v2.github.io/">Matrix-Game 2.0 code and model weights</a>. The model generates gameplay at 25 frames per second as players move and turn.</p>
+        </li>
+        <li>
+          <time datetime="2025-06">Jun 2025</time>
+          <p>We introduced <a href="https://arxiv.org/abs/2506.18701">Matrix-Game 1.0</a>, the first model in our series on generating game worlds that respond to player actions.</p>
+        </li>
+      </ul>
     </section>
 
     <section id="publications" aria-labelledby="pub-heading">
